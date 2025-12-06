@@ -1,0 +1,12 @@
+# SheetDB REST API Server Dependencies
+
+# Core dependency
+sheetdb>=0.1.0
+
+# Web framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
